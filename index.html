@@ -116,8 +116,11 @@
   .hero-meta span{color:var(--muted);font-size:13.5px}
 
   /* ---------- sections ---------- */
-  section{padding:48px 0 4px}
-  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+  section{padding:76px 0 4px;scroll-margin-top:64px}
+  .sec-head{
+    display:flex;align-items:baseline;gap:14px;margin-bottom:10px;flex-wrap:wrap;
+    border-top:1.5px solid var(--ink);padding-top:26px;
+  }
   .sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--verm);font-size:15px;font-weight:500}
   h2{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(28px,4vw,38px);margin:0;line-height:1.2}
   .sec-head .en{color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.18em}
@@ -301,7 +304,8 @@
     .series-gallery{grid-template-columns:repeat(3,1fr)}
     .about-grid{grid-template-columns:1fr}
     .portrait{max-width:300px}
-    section{padding-top:38px}
+    section{padding-top:58px}
+    .sec-head{padding-top:20px}
   }
   @media (max-width:540px){
     .wrap{padding:0 18px}
